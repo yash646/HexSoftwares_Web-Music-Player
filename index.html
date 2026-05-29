@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Music Player</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+  <!-- Mobile Structure -->
+
+  <div class="mobile">
+
+    <!-- Notch -->
+
+    <div class="notch"></div>
+
+    <!-- Screen -->
+
+    <div class="screen">
+
+      <!-- Navbar -->
+
+      <div class="navbar">
+
+        <button class="nav-btn" id="menuBtn">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <h2>Music Player</h2>
+
+        <button class="nav-btn" id="moreBtn">
+          <i class="fa-solid fa-gear"></i>
+        </button>
+
+      </div>
+
+      <!-- Menu -->
+
+      <div class="menu" id="menu">
+
+        <button class="menu-item" id="homeBtn">
+          Home
+        </button>
+
+        <button class="menu-item" id="playlistBtn">
+          Playlist
+        </button>
+
+        <button class="menu-item" id="favoriteBtn">
+          Favourite
+        </button>
+
+        <button class="menu-item" id="settingBtn">
+          Setting
+        </button>
+
+      </div>
+
+      <!-- Album -->
+
+      <div class="album">
+
+        <img
+          src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?q=80&w=1000"
+          alt="album">
+
+      </div>
+
+      <!-- Song Details -->
+
+      <div class="song-details">
+
+        <h3 id="title">Dreams</h3>
+
+        <p id="artist">Artist One</p>
+
+      </div>
+
+      <!-- Progress -->
+
+      <div class="progress-area">
+
+        <div class="time">
+
+          <span id="current">0:00</span>
+
+          <span id="duration">0:00</span>
+
+        </div>
+
+        <div class="progress-bar" id="progress-bar">
+
+          <div class="progress" id="progress"></div>
+
+        </div>
+
+      </div>
+
+      <!-- Controls -->
+
+      <div class="controls">
+
+        <button id="prev">
+          <i class="fa-solid fa-backward"></i>
+        </button>
+
+        <button id="play">
+          <i class="fa-solid fa-play"></i>
+        </button>
+
+        <button id="next">
+          <i class="fa-solid fa-forward"></i>
+        </button>
+
+      </div>
+
+      <!-- Volume -->
+
+      <div class="volume-section">
+
+        <div class="volume-text">
+          Volume
+        </div>
+
+        <div class="volume-box">
+
+          <i class="fa-solid fa-volume-low"></i>
+
+          <input
+            type="range"
+            min="0"
+            max="1"
+            step="0.01"
+            value="1"
+            id="volume">
+
+          <i class="fa-solid fa-volume-high"></i>
+
+        </div>
+
+      </div>
+
+      <!-- Playlist -->
+
+      <div class="playlist" id="playlist"></div>
+
+    </div>
+
+  </div>
+
+  <!-- Audio -->
+
+  <audio id="audio"></audio>
+
+  <!-- JS -->
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>

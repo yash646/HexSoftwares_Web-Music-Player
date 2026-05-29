@@ -1,0 +1,295 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+body{
+  background:#050505;
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  overflow:hidden;
+}
+
+/* Mobile Structure */
+
+.mobile{
+  width:300px;
+  height:620px;
+  background:#111;
+  border-radius:38px;
+  border:6px solid #ffffff;
+  padding:10px;
+  position:relative;
+  overflow:hidden; /* FIXED EXTRA GREEN PART */
+  box-shadow:
+    0 0 30px rgba(0,0,0,0.9),
+    inset 0 0 10px rgba(255,255,255,0.04);
+}
+
+/* Notch */
+
+.notch{
+  width:110px;
+  height:20px;
+  background:#000;
+  border-radius:20px;
+  position:absolute;
+  top:10px;
+  left:50%;
+  transform:translateX(-50%);
+  z-index:1000;
+}
+
+/* Screen */
+
+.screen{
+  width:100%;
+  height:100%;
+  background:#1b1b1b;
+  border-radius:28px;
+  padding:40px 16px 16px;
+  position:relative;
+  overflow:hidden;
+  color:#fff;
+  display:flex;
+  flex-direction:column;
+}
+
+/* Navbar */
+
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.navbar h2{
+  color:#1ed760;
+  font-size:20px;
+  font-weight:bold;
+}
+
+/* Navbar Buttons */
+
+.nav-btn{
+  width:36px;
+  height:36px;
+  border:none;
+  border-radius:50%;
+  background:#2c2c2c;
+  color:#fff;
+  font-size:14px;
+  cursor:pointer;
+  transition:0.3s;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.nav-btn:hover{
+  background:#1ed760;
+}
+
+/* Menu */
+
+.menu{
+  width:150px;
+  background:#222;
+  border-radius:14px;
+  padding:10px;
+  position:absolute;
+  top:78px;
+  left:16px;
+  display:none;
+  z-index:999;
+  box-shadow:0 0 15px rgba(0,0,0,0.6);
+}
+
+.menu.active{
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+}
+
+/* Menu Buttons */
+
+.menu-item{
+  width:100%;
+  padding:10px;
+  border:none;
+  border-radius:10px;
+  background:#333;
+  color:#fff;
+  cursor:pointer;
+  transition:0.3s;
+  text-align:left;
+}
+
+.menu-item:hover{
+  background:#1ed760;
+}
+
+/* Album */
+
+.album{
+  margin-top:18px;
+  display:flex;
+  justify-content:center;
+}
+
+.album img{
+  width:210px;
+  height:210px;
+  object-fit:cover;
+  border-radius:22px;
+  box-shadow:0 0 20px rgba(0,0,0,0.5);
+}
+
+/* Song Details */
+
+.song-details{
+  text-align:center;
+  margin-top:16px;
+}
+
+.song-details h3{
+  font-size:24px;
+  margin-bottom:5px;
+}
+
+.song-details p{
+  color:#cfcfcf;
+  font-size:14px;
+}
+
+/* Progress */
+
+.progress-area{
+  margin-top:18px;
+}
+
+.time{
+  display:flex;
+  justify-content:space-between;
+  margin-bottom:8px;
+  font-size:12px;
+}
+
+.progress-bar{
+  width:100%;
+  height:5px;
+  background:#444;
+  border-radius:20px;
+  cursor:pointer;
+}
+
+.progress{
+  width:0%;
+  height:100%;
+  background:#1ed760;
+  border-radius:20px;
+}
+
+/* Controls */
+
+.controls{
+  margin-top:24px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:18px;
+}
+
+.controls button{
+  width:50px;
+  height:50px;
+  border:none;
+  border-radius:50%;
+  background:#1ed760;
+  color:#fff;
+  font-size:16px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.controls button:hover{
+  transform:scale(1.08);
+}
+
+/* Volume */
+
+.volume-section{
+  margin-top:22px;
+}
+
+.volume-text{
+  margin-bottom:8px;
+  font-size:14px;
+}
+
+.volume-box{
+  display:flex;
+  align-items:center;
+  gap:8px;
+}
+
+.volume-box input{
+  width:100%;
+  accent-color:#1ed760;
+}
+
+/* Playlist */
+
+.playlist{
+  margin-top:18px;
+  overflow-y:auto;
+  padding-right:3px;
+  flex:1;
+}
+
+.playlist::-webkit-scrollbar{
+  width:4px;
+}
+
+.playlist::-webkit-scrollbar-thumb{
+  background:#1ed760;
+  border-radius:20px;
+}
+
+.song{
+  background:#222;
+  padding:10px;
+  border-radius:12px;
+  margin-bottom:8px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.song:hover{
+  background:#333;
+}
+
+.song.active{
+  background:#1ed760;
+}
+
+.song-info h4{
+  font-size:14px;
+  margin-bottom:3px;
+}
+
+.song-info p{
+  font-size:11px;
+  color:#ddd;
+}
+
+.song.active p{
+  color:#fff;
+}
